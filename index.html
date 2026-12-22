@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VK Quantum Technologies | Web Development</title>
+<meta name="claude:search" content="Business website for VK Quantum Technologies, a web development service. Visitors see the services offered and the work process, then book or enquire by WhatsApp, email or phone. Dark hero with a teal accent and a booking form.">
+<style>
+:root{color-scheme:light;--ink:#0b1220;--bg:#f6f8fb;--card:#fff;--text:#111a2c;--mute:#56627a;--line:#dde3ee;--acc:#0f8f83;--glow:#3ee0cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0 0 12px}h2{font-size:1.8rem}
+section{padding:64px 0;scroll-margin-top:60px}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:1rem}
+.p{background:var(--glow);color:var(--ink)}.g{border-color:#3a4a66;color:#fff}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+.card p{margin:0;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--glow);z-index:9}
+.hero{position:relative;overflow:hidden}.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}.hero .w{position:relative}
+#typed{color:var(--glow);display:block;min-height:1.2em;white-space:nowrap}
+.card{transition:transform .25s,box-shadow .25s,border-color .25s}
+#services .card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;cursor:pointer;text-align:left;font:inherit;color:inherit}
+#services .card:hover,#services .card:focus-visible{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 14px 30px #0b122022}
+#services .card span{display:block;margin-top:12px;color:var(--acc);font-weight:600}#services .card p{display:block}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+#menu{display:none;background:none;border:1px solid #3a4a66;color:#fff;border-radius:10px;height:36px;width:38px;font-size:1.1rem;cursor:pointer}
+@media(max-width:860px){#menu{display:block}nav{gap:8px}nav.open a:not(.btn){display:block}nav .links{display:none}nav.open .links{display:grid;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:12px 20px 18px;gap:12px}}
+@media(min-width:861px){nav .links{display:flex;gap:20px}}
+@media(max-width:360px){header b{font-size:.72rem}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font:inherit;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--text);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.sw{width:36px;height:36px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}.sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.mock{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;max-width:620px;margin-top:16px;--c:#0f8f83}
+.mock .top{background:#e6eaf2;padding:8px 12px;font-size:.75rem;color:var(--mute)}
+.mock .h{background:var(--c);color:#fff;padding:32px 20px;transition:background .3s}.mock .h h3{margin:0 0 6px;overflow-wrap:anywhere}
+.mock .h i{display:inline-block;font-style:normal;background:#fff;color:#111a2c;border-radius:8px;padding:6px 14px;margin-top:10px;font-weight:600;font-size:.85rem}
+.mock .b{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px}.mock .b div{height:56px;border-radius:8px;background:#eef1f7;border-top:4px solid var(--c)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px;max-width:720px}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0;color:var(--mute)}
+#float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));background:#25d366;color:#06240f;border-radius:99px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px #0005;z-index:6}
+footer{padding-bottom:84px!important}
+[hidden]{display:none!important}
+main{min-height:75vh}nav a[aria-current=page]:not(.btn){color:var(--glow)}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<style>
+header{position:sticky;top:0;background:var(--ink);color:#fff;z-index:5}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px}
+header b{letter-spacing:.04em;font-size:.95rem}
+nav{display:flex;gap:20px;align-items:center}nav a{color:#c9d3e6;text-decoration:none}
+header b{line-height:1.25;min-width:0}
+nav{flex-shrink:0}
+nav a.btn{display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 16px;color:var(--ink);line-height:1;white-space:nowrap;font-size:.9rem}
+@media(max-width:860px){nav a:not(.btn){display:none}}
+@media(max-width:420px){header .w{padding:0 14px}header b{font-size:.8rem;letter-spacing:.02em}nav a.btn{height:36px;padding:0 12px;font-size:.85rem}}
+.hero{background:radial-gradient(circle at 80% 10%,#12414a,transparent 55%),var(--ink);color:#fff;padding:88px 0}
+.hero h1{font-size:clamp(2.1rem,6vw,3.5rem);max-width:15ch}
+.hero p{color:#b9c5da;max-width:52ch;font-size:1.1rem}
+.hero .btn{margin:8px 8px 0 0}
+</style>
+<header><div class="w"><a href="#home" style="color:inherit;text-decoration:none"><b>VK QUANTUM TECHNOLOGIES</b></a><nav id="nav"><div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#design">Design &amp; plan</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div><a class="btn p" href="#book">Book now</a><button type="button" id="menu" aria-label="Menu" aria-expanded="false">☰</button></nav></div></header>
+<main>
+<div class="hero" data-page="home"><canvas id="net" aria-hidden="true"></canvas><div class="w">
+<h1>We build <span id="typed">websites</span> that work for your business</h1>
+<p>VK Quantum Technologies designs and develops fast, mobile-friendly websites and web applications for businesses.</p>
+<a class="btn p" href="#book">Book a service</a><a class="btn g" href="https://wa.me/919347854609" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div></div>
+
+<section id="services" data-page="services"><div class="w"><h2>Services</h2><p>Tap a service to start your booking.</p><div class="grid">
+<button type="button" class="card rv" data-s="Business website"><h3>Business websites</h3><p>A professional site that presents your company, services and contact details.</p><span>Book this →</span></button>
+<button type="button" class="card rv" data-s="Landing page"><h3>Landing pages</h3><p>Focused single pages for campaigns, launches and lead collection.</p><span>Book this →</span></button>
+<button type="button" class="card rv" data-s="E-commerce store"><h3>E-commerce stores</h3><p>Online shops with product listings, cart and checkout.</p><span>Book this →</span></button>
+<button type="button" class="card rv" data-s="Web application"><h3>Web applications</h3><p>Custom dashboards, booking systems and internal tools.</p><span>Book this →</span></button>
+<button type="button" class="card rv" data-s="Website redesign"><h3>Website redesign</h3><p>A modern, faster and mobile-ready version of your current site.</p><span>Book this →</span></button>
+<button type="button" class="card rv" data-s="Maintenance and support"><h3>Maintenance and support</h3><p>Updates, fixes and improvements after launch.</p><span>Book this →</span></button>
+</div></div></section>
+
+<section id="try" data-page="design"><div class="w"><h2>Preview your website idea</h2><p>Type your business name and pick a colour. This is a rough sketch, not a final design.</p>
+<label style="max-width:620px">Business name<input type="text" id="biz" placeholder="Your business" maxlength="40"></label>
+<div class="chips" style="margin-top:12px" id="colors"></div>
+<div class="mock" id="mock"><div class="top">● ● ●  yourwebsite</div><div class="h"><h3 id="mname">Your business</h3><div>Welcome. Here is what we offer.</div><i>Get started</i></div><div class="b"><div></div><div></div><div></div></div></div>
+<p><button type="button" class="btn send" id="like">I like this, book it</button></p></div></section>
+
+<section id="planner" data-page="design"><div class="w"><h2>Plan your project</h2><p>Pick what you need and we add it to your booking.</p>
+<div class="chips" id="feats"></div><p id="count" role="status">0 features selected</p>
+<button type="button" class="btn send" id="add">Add to booking</button></div></section>
+
+<style>#process{background:#eaeff7}.n{color:var(--acc);font-weight:700}</style>
+<section id="process" data-page="home"><div class="w"><h2>How we work</h2><div class="grid">
+<div class="card"><div class="n">01</div><h3>Discuss</h3><p>Tell us your goals, features and timeline.</p></div>
+<div class="card"><div class="n">02</div><h3>Plan and quote</h3><p>We agree on scope, price and delivery date.</p></div>
+<div class="card"><div class="n">03</div><h3>Build and review</h3><p>You see progress and share feedback.</p></div>
+<div class="card"><div class="n">04</div><h3>Launch</h3><p>Your site goes live, with support available.</p></div>
+</div></div></section>
+
+<section id="faq" data-page="faq"><div class="w"><h2>Common questions</h2>
+<details><summary>How much does a website cost?</summary><p>It depends on the pages and features you need. Send your requirements and we will give you a quote.</p></details>
+<details><summary>How long does it take?</summary><p>The timeline depends on the scope. We agree on a delivery date before work starts.</p></details>
+<details><summary>What should I send to get started?</summary><p>Your business name, what you sell or do, the pages you want and any websites you like.</p></details>
+<details><summary>Can you update my existing website?</summary><p>Yes. Choose website redesign or maintenance in the booking form.</p></details>
+</div></section>
+
+<style>
+form{max-width:620px;display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background-color:#fff;color:var(--text);color-scheme:light;width:100%}
+input:-webkit-autofill,input:-webkit-autofill:focus{-webkit-box-shadow:0 0 0 1000px #fff inset;-webkit-text-fill-color:var(--text)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.send{background:var(--acc);color:#fff}.alt{border-color:var(--acc);color:var(--acc);background:#fff}
+#msg{color:#b42318;margin:0;min-height:1.4em}
+</style>
+<section id="book" data-page="book"><div class="w"><h2>Book a service</h2><p>Fill in your details, then send the request by WhatsApp or email. It is sent only after you press send in that app.</p>
+<form id="f">
+<label>Your name<input type="text" id="name" autocomplete="name"></label>
+<label>Your phone or email<input type="text" id="reply" autocomplete="off"></label>
+<label>Service<select id="service"><option>Business website</option><option>Landing page</option><option>E-commerce store</option><option>Web application</option><option>Website redesign</option><option>Maintenance and support</option><option>Something else</option></select></label>
+<label>Project details<textarea id="details" rows="4"></textarea></label>
+<p id="msg" role="status"></p>
+<div class="row"><a class="btn send" id="wa" target="_blank" rel="noopener" href="https://wa.me/919347854609">Send on WhatsApp</a><a class="btn alt" id="em" target="_blank" rel="noopener" href="mailto:Vkquantumtech@gmail.com">Send by email</a></div>
+</form></div></section>
+
+<style>#contact{background:var(--ink);color:#fff}#contact .card{background:#131d31;border-color:#26344f}#contact p{color:#b9c5da}#contact a{color:var(--glow);word-break:break-all}footer{background:var(--ink);color:#8290ab;border-top:1px solid #26344f;padding:22px 0;font-size:.9rem}</style>
+<section id="contact" data-page="contact"><div class="w"><h2>Contact us</h2><div class="grid">
+<div class="card"><h3>Phone</h3><p><a href="tel:+919347854609">+91 93478 54609</a></p></div>
+<div class="card"><h3>WhatsApp</h3><p><a href="https://wa.me/919347854609" target="_blank" rel="noopener">+91 93478 54609</a></p></div>
+<div class="card"><h3>Email</h3><p><a href="mailto:Vkquantumtech@gmail.com">Vkquantumtech@gmail.com</a></p></div>
+<div class="card"><h3>Instagram and LinkedIn</h3><p>Coming soon</p></div>
+</div></div></section>
+</main>
+<footer><div class="w">© 2026 VK Quantum Technologies</div></footer>
+<a id="float" href="https://wa.me/919347854609" target="_blank" rel="noopener">WhatsApp us</a>
+<script>
+const $=i=>document.getElementById(i),ids=['name','reply','service','details','biz'];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let color=0,picked=[];
+const colors=[['#0f8f83','Teal'],['#2f55d4','Blue'],['#7c3aed','Purple'],['#c2410c','Orange'],['#be185d','Pink'],['#111827','Black']];
+const feats=['Contact form','Photo gallery','Online payments','Booking system','WhatsApp chat','Admin dashboard','Blog','SEO setup'];
+function sync(){const t=`Hello VK Quantum Technologies,\nName: ${$('name').value}\nContact: ${$('reply').value}\nService: ${$('service').value}\nDetails: ${$('details').value}`;
+$('wa').href='https://wa.me/919347854609?text='+encodeURIComponent(t);
+$('em').href='mailto:Vkquantumtech@gmail.com?subject='+encodeURIComponent('Booking: '+$('service').value)+'&body='+encodeURIComponent(t)}
+$('f').addEventListener('input',()=>{$('msg').textContent='';sync()});
+$('f').addEventListener('submit',e=>e.preventDefault());
+for(const id of ['wa','em'])$(id).addEventListener('click',e=>{sync();if(!$('name').value.trim()||!$('reply').value.trim()){e.preventDefault();$('msg').textContent='Please enter your name and phone or email.'}});
+const h=window.claude?.hot;
+const goBook=()=>{sync();location.hash='book'};
+const addLine=(key,val)=>{const d=$('details'),rest=d.value.split('\n').filter(l=>l&&!l.startsWith(key));d.value=[...rest,key+val].join('\n');sync()};
+document.querySelectorAll('#services .card').forEach(c=>c.addEventListener('click',()=>{$('service').value=c.dataset.s;goBook()}));
+function paint(){$('mock').style.setProperty('--c',colors[color][0]);$('mname').textContent=$('biz').value.trim()||'Your business';[...$('colors').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===color))}
+colors.forEach(([c,n],i)=>{const b=document.createElement('button');b.type='button';b.className='sw';b.style.background=c;b.setAttribute('aria-label',n);b.onclick=()=>{color=i;paint()};$('colors').append(b)});
+$('biz').addEventListener('input',paint);
+$('like').onclick=()=>{addLine('Design: ',colors[color][1]+' theme for '+($('biz').value.trim()||'my business'));goBook()};
+function chips(){[...$('feats').children].forEach(b=>b.setAttribute('aria-pressed',picked.includes(b.textContent)));$('count').textContent=picked.length+' feature'+(picked.length===1?'':'s')+' selected'}
+feats.forEach(f=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=f;b.onclick=()=>{picked=picked.includes(f)?picked.filter(x=>x!==f):[...picked,f];chips()};$('feats').append(b)});
+$('add').onclick=()=>{if(!picked.length){$('count').textContent='Pick at least one feature first.';return}addLine('Features: ',picked.join(', '));goBook()};
+const menu=$('menu'),nav=$('nav');const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;$('bar').style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
+if(!calm&&window.IntersectionObserver){document.querySelectorAll('.card:not(#services .card)').forEach(c=>c.classList.add('rv'));
+document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),700)}}));
+document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+if(!calm){const words=['websites','online stores','web apps','landing pages'];let w=0,n=words[0].length,dir=-1;
+(function type(){n+=dir;$('typed').textContent=words[w].slice(0,n);let t=dir<0?50:90;if(n===0){w=(w+1)%words.length;dir=1}else if(n===words[w].length){dir=-1;t=1800}setTimeout(type,t)})()}
+(function(){const c=$('net'),x=c.getContext('2d');let W,H,pts=[],m={x:-999,y:-999};
+const size=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;pts=Array.from({length:Math.min(60,W/14|0)},()=>({x:Math.random()*W,y:Math.random()*H,a:Math.random()-.5,b:Math.random()-.5}));if(calm)draw()};
+const line=(p,q,d)=>{const l=Math.hypot(p.x-q.x,p.y-q.y);if(l<d){x.globalAlpha=1-l/d;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}};
+function draw(){x.clearRect(0,0,W,H);x.strokeStyle=x.fillStyle='#3ee0cf';pts.forEach((p,i)=>{if(!calm){p.x=(p.x+p.a*.6+W)%W;p.y=(p.y+p.b*.6+H)%H}x.globalAlpha=1;x.fillRect(p.x-1.5,p.y-1.5,3,3);for(let j=i+1;j<pts.length;j++)line(p,pts[j],100);line(p,m,150)});if(!calm)requestAnimationFrame(draw)}
+c.parentElement.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}});
+addEventListener('resize',()=>{if(c.offsetWidth!==W)size()});size();if(!calm)draw()})();
+function route(){const want=location.hash.slice(1),pages=[...document.querySelectorAll('[data-page]')];
+const page=pages.some(e=>e.dataset.page===want)?want:'home';
+pages.forEach(e=>e.hidden=e.dataset.page!==page);
+nav.querySelectorAll('a').forEach(a=>a.hash==='#'+page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+$('float').hidden=page==='book';setMenu(false);dispatchEvent(new Event('resize'));requestAnimationFrame(()=>scrollTo({top:0,behavior:'instant'}))}
+addEventListener('hashchange',route);route();
+h?.snapshot?.(()=>({...Object.fromEntries(ids.map(i=>[i,$(i).value])),color,picked}));
+const start=d=>{ids.forEach(i=>{if(d&&d[i]!=null)$(i).value=d[i]});color=d?.color??0;picked=d?.picked??[];paint();chips();sync()};
+h?.ready?h.ready(start):start(h?.data);
+</script>
+</body>
+</html>
